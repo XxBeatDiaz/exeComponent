@@ -46,7 +46,7 @@ const cards = [
 ];
 
 
-const homePage = createHomePage(cards);
+const homePage = await createHomePage();
 root.appendChild(homePage);
 
 const cardsList = document.getElementById("cards");

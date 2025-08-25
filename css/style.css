@@ -63,7 +63,7 @@ nav {
     align-items: center;
     width: 90%; 
     height: 90%;
-    padding-bottom: 4%;
+    padding: 3% 0;
     border-bottom: 1px solid rgba(188, 185, 185, 0.566);
     border-bottom-width: 2px;
     cursor: pointer;
